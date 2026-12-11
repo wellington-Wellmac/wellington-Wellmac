@@ -2,35 +2,35 @@
 
 ### Java Full Stack Developer | Software Engineer | AI & Cybersecurity Enthusiast
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Perfil_Profissional-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/wellington-wellmac-56649010b/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Professional_Profile-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/wellington-wellmac-56649010b/)
 
 ---
 
-## 🚀 Sobre mim
+## 🚀 About Me
 
-Sou **Desenvolvedor Java Full Stack e Engenheiro de Software**, com mais de 9 anos de experiência no desenvolvimento, manutenção, integração e modernização de sistemas corporativos.
+I am a **Java Full Stack Developer and Software Engineer** with over 9 years of experience in developing, maintaining, integrating, and modernizing enterprise software systems.
 
-Atuo na construção de soluções de software utilizando diferentes tecnologias, arquiteturas e padrões de desenvolvimento, com experiência em ambientes corporativos, sistemas legados, integrações e aplicações distribuídas.
+I build software solutions using different technologies, architectures, and development patterns, with experience in enterprise environments, legacy systems, integrations, and distributed applications.
 
-Minha experiência contempla desenvolvimento Backend e Frontend, APIs REST, Web Services SOAP, microsserviços, processamento de dados, bancos relacionais e qualidade de software.
+My experience covers Backend and Frontend Development, REST APIs, SOAP Web Services, microservices, data processing, relational databases, and software quality practices.
 
-**Principais tecnologias:**
+**Main Technologies:**
 
-- Java, Java EE, Spring Boot e Node.js/NestJS.
-- Python, Django e Django REST Framework.
-- Golang.
-- Angular, React e Vue.js.
-- PostgreSQL, MySQL, SQL Server, Oracle e IBM DB2.
-- Docker, Git, Jenkins e GitLab CI/CD.
-- JUnit, Mockito, Selenium e Robot Framework.
+- Java, Java EE, Spring Boot, and Node.js/NestJS.
+- Python, Django, and Django REST Framework.
+- Golang (Go).
+- Angular, React, and Vue.js.
+- PostgreSQL, MySQL, SQL Server, Oracle, and IBM DB2.
+- Docker, Git, Jenkins, and GitLab CI/CD.
+- JUnit, Mockito, Selenium, and Robot Framework.
 
-Tenho interesse constante em arquitetura de software, engenharia de sistemas distribuídos, segurança de aplicações e desenvolvimento de soluções utilizando Inteligência Artificial.
+I have a strong interest in software architecture, distributed systems engineering, application security, and developing solutions powered by Artificial Intelligence.
 
 ---
 
-## 💻 Stack Tecnológica
+## 💻 Technology Stack
 
-### ⚙️ Backend
+### ⚙️ Backend Development
 
 [![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://www.java.com/)
 [![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)](https://spring.io/projects/spring-boot)
@@ -41,7 +41,7 @@ Tenho interesse constante em arquitetura de software, engenharia de sistemas dis
 [![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)](https://www.djangoproject.com/)
 [![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)](https://go.dev/)
 
-### 🎨 Frontend
+### 🎨 Frontend Development
 
 [![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)](https://angular.dev/)
 [![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://react.dev/)
@@ -51,7 +51,7 @@ Tenho interesse constante em arquitetura de software, engenharia de sistemas dis
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/docs/Web/HTML)
 [![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/docs/Web/CSS)
 
-### 🗄️ Bancos de Dados
+### 🗄️ Databases
 
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
 [![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)](https://www.mysql.com/)
@@ -60,41 +60,41 @@ Tenho interesse constante em arquitetura de software, engenharia de sistemas dis
 [![IBM DB2](https://img.shields.io/badge/IBM_DB2-052FAD?style=for-the-badge&logo=ibm&logoColor=white)](https://www.ibm.com/products/db2)
 [![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)](https://redis.io/)
 
-### 📨 Mensageria e Comunicação Assíncrona
+### 📨 Messaging and Asynchronous Communication
 
 [![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)](https://kafka.apache.org/)
 [![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)](https://www.rabbitmq.com/)
 [![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)](https://redis.io/)
 
 - Event-Driven Architecture.
-- Comunicação assíncrona.
-- Filas e publicação/assinatura (Pub/Sub).
-- Processamento de eventos.
-- Integração entre microsserviços.
+- Asynchronous Communication.
+- Message Queues and Publish/Subscribe (Pub/Sub).
+- Event Processing.
+- Microservices Integration.
 
-### 🏗️ Arquitetura de Software
+### 🏗️ Software Architecture
 
-- **Microservices Architecture** — [Referência](https://microservices.io/)
-- **Clean Architecture** — [Referência](https://blog.cleancoder.com/)
-- **Hexagonal Architecture (Ports and Adapters)** — [Referência](https://alistair.cockburn.us/hexagonal-architecture/)
-- **Domain-Driven Design (DDD)** — [Referência](https://www.domainlanguage.com/ddd/)
-- **Layered Architecture** — Arquitetura em camadas.
-- **Event-Driven Architecture** — Arquitetura orientada a eventos.
+- **Microservices Architecture** — [Reference](https://microservices.io/)
+- **Clean Architecture** — [Reference](https://blog.cleancoder.com/)
+- **Hexagonal Architecture (Ports and Adapters)** — [Reference](https://alistair.cockburn.us/hexagonal-architecture/)
+- **Domain-Driven Design (DDD)** — [Reference](https://www.domainlanguage.com/ddd/)
+- **Layered Architecture** — Separation of software responsibilities into layers.
+- **Event-Driven Architecture** — Event-based communication and processing.
 - **CQRS** — Command Query Responsibility Segregation.
-- **Event Sourcing** — Armazenamento de eventos.
-- **Microfrontends** — [Referência](https://micro-frontends.org/)
+- **Event Sourcing** — Event-based data persistence.
+- **Microfrontends** — [Reference](https://micro-frontends.org/)
 - **MVC** — Model-View-Controller.
-- **API Gateway** e integração de sistemas.
-- Sistemas distribuídos e escalabilidade.
+- **API Gateway** and System Integration.
+- Distributed Systems and Scalability.
 
-### 🧩 Princípios e Padrões de Projeto
+### 🧩 Software Engineering Principles and Design Patterns
 
-- **SOLID** — Princípios fundamentais para o desenvolvimento de software orientado a objetos.
-- **Padrões de Projeto (Design Patterns)** — Aplicação de soluções reutilizáveis para problemas recorrentes de desenvolvimento de software.
+- **SOLID Principles** — Fundamental principles for object-oriented software development.
+- **Design Patterns** — Reusable solutions to recurring software development problems.
 
-Referência: [Refactoring Guru — Design Patterns](https://refactoring.guru/design-patterns)
+Reference: [Refactoring Guru — Design Patterns](https://refactoring.guru/design-patterns)
 
-### 🐳 DevOps, Cloud e Ferramentas
+### 🐳 DevOps, Cloud and Tools
 
 [![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://www.docker.com/)
 [![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)](https://kubernetes.io/)
@@ -108,7 +108,7 @@ Referência: [Refactoring Guru — Design Patterns](https://refactoring.guru/des
 
 ---
 
-## 🧪 Qualidade de Software e Testes
+## 🧪 Software Quality and Testing
 
 [![JUnit](https://img.shields.io/badge/JUnit-25A162?style=for-the-badge&logo=junit5&logoColor=white)](https://junit.org/)
 [![Mockito](https://img.shields.io/badge/Mockito-78A641?style=for-the-badge)](https://site.mockito.org/)
@@ -116,21 +116,21 @@ Referência: [Refactoring Guru — Design Patterns](https://refactoring.guru/des
 [![Robot Framework](https://img.shields.io/badge/Robot_Framework-000000?style=for-the-badge&logo=robotframework&logoColor=white)](https://robotframework.org/)
 [![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)](https://pytest.org/)
 
-- Testes unitários e de integração.
-- Testes de APIs REST.
-- Testes funcionais e automatizados.
-- Testes de regressão.
-- Qualidade e cobertura de código.
-- Validação de sistemas legados.
-- Mainframe, COBOL e JCL.
+- Unit and Integration Testing.
+- REST API Testing.
+- Functional and Automated Testing.
+- Regression Testing.
+- Software Quality and Code Coverage.
+- Legacy System Validation.
+- Mainframe, COBOL, and JCL Testing.
 
 ---
 
-## 🔐 Segurança da Informação, Cibersegurança e DevSecOps
+## 🔐 Information Security, Cybersecurity and DevSecOps
 
-Estudando e aprofundando conhecimentos em segurança de aplicações, desenvolvimento seguro e proteção de sistemas corporativos.
+Currently studying and expanding my knowledge of application security, secure software development, and enterprise system protection.
 
-### Ferramentas de Segurança
+### Security Tools
 
 [![OWASP](https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white)](https://owasp.org/)
 [![OWASP ZAP](https://img.shields.io/badge/OWASP_ZAP-00549E?style=for-the-badge&logo=owasp&logoColor=white)](https://www.zaproxy.org/)
@@ -140,41 +140,41 @@ Estudando e aprofundando conhecimentos em segurança de aplicações, desenvolvi
 [![Trivy](https://img.shields.io/badge/Trivy-1904DA?style=for-the-badge)](https://trivy.dev/)
 [![Gitleaks](https://img.shields.io/badge/Gitleaks-222222?style=for-the-badge)](https://github.com/gitleaks/gitleaks)
 
-**Outras ferramentas e referências:**
+**Additional Tools and References:**
 
-- [OWASP Top 10](https://owasp.org/www-project-top-ten/) — principais riscos de aplicações web.
-- [OWASP API Security Top 10](https://owasp.org/www-project-api-security/) — segurança de APIs.
-- [OWASP ASVS](https://owasp.org/www-project-application-security-verification-standard/) — requisitos de verificação de segurança.
-- [OWASP Dependency-Check](https://owasp.org/www-project-dependency-check/) — análise de dependências.
-- [Trivy](https://trivy.dev/) — análise de vulnerabilidades em containers e dependências.
-- [Semgrep](https://semgrep.dev/) — análise estática de código.
-- [Gitleaks](https://github.com/gitleaks/gitleaks) — identificação de segredos expostos.
-- [SonarQube](https://www.sonarsource.com/products/sonarqube/) — qualidade e análise estática de código.
-- [Burp Suite](https://portswigger.net/burp) — testes de segurança de aplicações web.
-- [OWASP ZAP](https://www.zaproxy.org/) — análise dinâmica de aplicações web.
+- [OWASP Top 10](https://owasp.org/www-project-top-ten/) — Most critical web application security risks.
+- [OWASP API Security Top 10](https://owasp.org/www-project-api-security/) — API security risks and vulnerabilities.
+- [OWASP ASVS](https://owasp.org/www-project-application-security-verification-standard/) — Application Security Verification Standard.
+- [OWASP Dependency-Check](https://owasp.org/www-project-dependency-check/) — Software dependency vulnerability analysis.
+- [Trivy](https://trivy.dev/) — Vulnerability scanning for containers and dependencies.
+- [Semgrep](https://semgrep.dev/) — Static Application Security Testing (SAST).
+- [Gitleaks](https://github.com/gitleaks/gitleaks) — Detection of exposed secrets and credentials.
+- [SonarQube](https://www.sonarsource.com/products/sonarqube/) — Code quality and static code analysis.
+- [Burp Suite](https://portswigger.net/burp) — Web application security testing.
+- [OWASP ZAP](https://www.zaproxy.org/) — Dynamic application security testing.
 
-### Conceitos de Segurança
+### Security Concepts
 
 - Application Security (AppSec).
 - Secure Software Development.
 - DevSecOps.
 - Security by Design.
-- Autenticação e autorização.
-- OAuth 2.0 e OpenID Connect.
-- JWT e gerenciamento de sessões.
-- Segurança de APIs.
-- SQL Injection e outras vulnerabilidades.
-- Criptografia e proteção de dados.
-- Gestão de riscos.
-- LGPD.
-- Segurança em Cloud.
-- Modelo de responsabilidade compartilhada.
+- Authentication and Authorization.
+- OAuth 2.0 and OpenID Connect.
+- JWT and Session Management.
+- API Security.
+- SQL Injection and Other Security Vulnerabilities.
+- Cryptography and Data Protection.
+- Risk Management.
+- LGPD (Brazilian General Data Protection Law).
+- Cloud Security.
+- Shared Responsibility Model.
 
 ---
 
-## 🤖 Inteligência Artificial, Machine Learning e IA Generativa
+## 🤖 Artificial Intelligence, Machine Learning and Generative AI
 
-Estudando e desenvolvendo projetos práticos relacionados à Inteligência Artificial, com foco em redes neurais e aplicações inteligentes.
+Studying and developing hands-on projects related to Artificial Intelligence, with a focus on neural networks and intelligent applications.
 
 [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)](https://pytorch.org/)
@@ -182,79 +182,79 @@ Estudando e desenvolvendo projetos práticos relacionados à Inteligência Artif
 [![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)](https://numpy.org/)
 [![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)](https://pandas.pydata.org/)
 
-**Áreas de estudo:**
+**Areas of Study:**
 
-- Inteligência Artificial (IA).
+- Artificial Intelligence (AI).
 - Machine Learning.
 - Deep Learning.
-- Redes Neurais Artificiais.
-- Redes MLP e CNN.
-- Processamento de Linguagem Natural (NLP).
+- Artificial Neural Networks.
+- MLP and CNN Architectures.
+- Natural Language Processing (NLP).
 - Large Language Models (LLMs).
-- IA Generativa.
-- Engenharia de Prompts.
-- Embeddings e bancos vetoriais.
+- Generative AI.
+- Prompt Engineering.
+- Embeddings and Vector Databases.
 - Retrieval-Augmented Generation (RAG).
-- Integração de modelos de IA com aplicações.
+- Integration of AI Models into Software Applications.
 
 ---
 
-## 📂 Projetos e Laboratórios
+## 📂 Projects and Labs
 
-Este GitHub reúne projetos profissionais, experimentos, laboratórios e aplicações desenvolvidas para aprofundamento técnico e demonstração prática de conhecimentos.
+This GitHub profile brings together professional projects, experiments, technical labs, and applications developed to strengthen technical expertise and demonstrate practical software engineering skills.
 
 ### 🧠 GridMind AI — Neural Networks Lab
 
-Laboratório de estudos e experimentação com redes neurais artificiais.
+A hands-on laboratory for studying and experimenting with artificial neural networks.
 
-- Python e PyTorch.
-- Redes MLP para classificação e regressão.
-- CNN para reconhecimento de imagens.
-- Treinamento e avaliação de modelos.
-- Testes automatizados.
-- Documentação e experimentos.
+- Python and PyTorch.
+- MLP Networks for Classification and Regression.
+- CNNs for Image Recognition.
+- Model Training and Evaluation.
+- Automated Testing.
+- Technical Documentation and Experiments.
 
-### ⚙️ Microsserviços com Mensageria
+### ⚙️ Microservices with Messaging
 
-Projeto de arquitetura distribuída para demonstrar conceitos de Engenharia de Software.
+A distributed architecture project designed to demonstrate Software Engineering concepts and practical implementation.
 
-- Java e Spring Boot.
-- Microsserviços independentes.
-- Comunicação assíncrona.
-- Mensageria.
-- APIs REST.
-- Docker e Docker Compose.
-- Persistência de dados.
-- Testes automatizados.
+- Java and Spring Boot.
+- Independent Microservices.
+- Asynchronous Communication.
+- Messaging Systems.
+- REST APIs.
+- Docker and Docker Compose.
+- Data Persistence.
+- Automated Testing.
 
 ### 🔐 Cybersecurity Lab
 
-Laboratórios práticos voltados ao estudo de Segurança da Informação e desenvolvimento seguro.
+Hands-on laboratories focused on Information Security and Secure Software Development.
 
-- Fundamentos de segurança de aplicações.
-- Análise de vulnerabilidades.
-- Segurança de APIs.
-- OWASP.
-- Práticas de DevSecOps.
-- Proteção de aplicações e dados.
+- Application Security Fundamentals.
+- Vulnerability Assessment.
+- API Security.
+- OWASP Security Practices.
+- DevSecOps Practices.
+- Application and Data Protection.
 
-*Os projetos em desenvolvimento terão seus respectivos repositórios, documentação, instruções de execução e evolução técnica publicados progressivamente.*
+*Projects currently under development will progressively be published with dedicated repositories, documentation, execution instructions, and technical improvements.*
 
 ---
 
-## 🎯 Objetivos Profissionais
+## 🎯 Professional Goals
 
-Busco evolução contínua nas áreas de:
+I am committed to continuous professional development in the following areas:
 
-- Engenharia de Software.
-- Desenvolvimento Backend e Full Stack.
-- Arquitetura de Software.
-- Sistemas Distribuídos e Microsserviços.
-- Segurança de Aplicações e DevSecOps.
-- Inteligência Artificial e Machine Learning.
-- Desenvolvimento de aplicações com IA Generativa.
+- Software Engineering.
+- Backend and Full Stack Development.
+- Software Architecture.
+- Distributed Systems and Microservices.
+- Application Security and DevSecOps.
+- Artificial Intelligence and Machine Learning.
+- Generative AI Application Development.
 
-Acredito que a combinação entre engenharia de software, arquitetura, segurança e inteligência artificial representa um caminho importante para a construção das próximas gerações de sistemas.
+I believe that combining software engineering, architecture, security, and artificial intelligence is essential to building the next generation of software systems.
 
 ---
 
@@ -268,14 +268,14 @@ Acredito que a combinação entre engenharia de software, arquitetura, seguranç
 
 ---
 
-## 🤝 Vamos nos conectar?
+## 🤝 Let's Connect!
 
-Estou aberto a oportunidades profissionais, networking, parcerias e colaboração em projetos de Engenharia de Software, Cibersegurança e Inteligência Artificial.
+I am open to professional opportunities, networking, partnerships, and collaboration on projects related to Software Engineering, Cybersecurity, and Artificial Intelligence.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Perfil_Profissional-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/wellington-wellmac-56649010b/)
-[![E-mail](https://img.shields.io/badge/E--mail-Entre_em_contato-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dev.wellmac@gmail.com)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-Fale_comigo-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5561991071342)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Professional_Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/wellington-wellmac-56649010b/)
+[![Email](https://img.shields.io/badge/Email-Get_in_Touch-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dev.wellmac@gmail.com)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-Contact_Me-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5561991071342)
 
-**Construindo soluções. Aprendendo continuamente. Evoluindo com tecnologia.**
+**Building Solutions. Learning Continuously. Growing Through Technology.**
 
-⭐ Obrigado por visitar meu perfil!
+⭐ Thank you for visiting my profile!
