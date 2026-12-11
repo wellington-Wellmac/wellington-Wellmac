@@ -89,33 +89,10 @@ Tenho interesse constante em arquitetura de software, engenharia de sistemas dis
 
 ### 🧩 Princípios e Padrões de Projeto
 
-**Princípios de desenvolvimento:**
+- **SOLID** — Princípios fundamentais para o desenvolvimento de software orientado a objetos.
+- **Padrões de Projeto (Design Patterns)** — Aplicação de soluções reutilizáveis para problemas recorrentes de desenvolvimento de software.
 
-- SOLID.
-- DRY (Don't Repeat Yourself).
-- KISS (Keep It Simple, Stupid).
-- YAGNI (You Aren't Gonna Need It).
-- Separation of Concerns.
-- Clean Code.
-- Fail Fast.
-- Dependency Inversion.
-
-**Design Patterns — Padrões GoF:**
-
-- Singleton.
-- Factory Method e Abstract Factory.
-- Builder.
-- Strategy.
-- Observer.
-- Adapter.
-- Facade.
-- Decorator.
-- Repository.
-- Dependency Injection.
-- Template Method.
-- Chain of Responsibility.
-
-Referência de estudos: [Refactoring Guru — Design Patterns](https://refactoring.guru/design-patterns)
+Referência: [Refactoring Guru — Design Patterns](https://refactoring.guru/design-patterns)
 
 ### 🐳 DevOps, Cloud e Ferramentas
 
@@ -293,24 +270,12 @@ Acredito que a combinação entre engenharia de software, arquitetura, seguranç
 
 ## 🤝 Vamos nos conectar?
 
-Estou aberto a conexões profissionais, oportunidades de trabalho, colaboração em projetos e troca de conhecimentos sobre Engenharia de Software, Cibersegurança e Inteligência Artificial.
+Estou aberto a oportunidades profissionais, networking, parcerias e colaboração em projetos de Engenharia de Software, Cibersegurança e Inteligência Artificial.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conecte--se-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/wellington-wellmac-56649010b/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Perfil_Profissional-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/wellington-wellmac-56649010b/)
+[![E-mail](https://img.shields.io/badge/E--mail-Entre_em_contato-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dev.wellmac@gmail.com)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-Fale_comigo-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5561991071342)
 
 **Construindo soluções. Aprendendo continuamente. Evoluindo com tecnologia.**
 
-
-
-
-## 🤝 Vamos nos conectar?
-
-Estou aberto a conexões profissionais, oportunidades de trabalho, networking, parcerias, colaboração em projetos e troca de conhecimentos nas áreas de Engenharia de Software, Cibersegurança e Inteligência Artificial.
-
-\<p align="center">   \<a href="[https://www.linkedin.com/in/wellington-wellmac-56649010b/](https://www.linkedin.com/in/wellington-wellmac-56649010b/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Conecte--se-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Conecte--se-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />   \</a>   \<a href="mailto\:dev.wellmac\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Entre_em_contato-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Entre_em_contato-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email" />   \</a>   \<a href="[https://wa.me/5561991071342](https://wa.me/5561991071342)">     \<img src="[https://img.shields.io/badge/WhatsApp-Fale_comigo-25D366?style=for-the-badge&logo=whatsapp&logoColor=white](https://img.shields.io/badge/WhatsApp-Fale_comigo-25D366?style=for-the-badge\&logo=whatsapp\&logoColor=white)" alt="WhatsApp" />   \</a> \</p>
-
-\<p align="center">   \<strong>Construindo soluções. Aprendendo continuamente. Evoluindo com tecnologia.\</strong> \</p>
-
-\<p align="center">   ⭐ Obrigado por visitar meu perfil! \</p>
-
-
-
+⭐ Obrigado por visitar meu perfil!
