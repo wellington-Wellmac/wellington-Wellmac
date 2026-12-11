@@ -18,6 +18,7 @@ Minha experiência contempla desenvolvimento Backend e Frontend, APIs REST, Web 
 
 - Java, Java EE, Spring Boot e Node.js/NestJS.
 - Python, Django e Django REST Framework.
+- Golang.
 - Angular, React e Vue.js.
 - PostgreSQL, MySQL, SQL Server, Oracle e IBM DB2.
 - Docker, Git, Jenkins e GitLab CI/CD.
@@ -298,16 +299,18 @@ Estou aberto a conexões profissionais, oportunidades de trabalho, colaboração
 
 **Construindo soluções. Aprendendo continuamente. Evoluindo com tecnologia.**
 
-⭐ Obrigado por visitar meu perfil!
 
-## 📫 Vamos conversar?
 
-Estou aberto a oportunidades profissionais, networking, parcerias e colaboração em projetos de Engenharia de Software, Inteligência Artificial e Cibersegurança.
 
-\<p align="center">   \<a href="mailto\:dev.wellmac\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Entre_em_contato-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Entre_em_contato-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a>   \<a href="[https://wa.me/5561991071342](https://wa.me/5561991071342)">     \<img src="[https://img.shields.io/badge/WhatsApp-Fale_comigo-25D366?style=for-the-badge&logo=whatsapp&logoColor=white](https://img.shields.io/badge/WhatsApp-Fale_comigo-25D366?style=for-the-badge\&logo=whatsapp\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/wellington-wellmac-56649010b/](https://www.linkedin.com/in/wellington-wellmac-56649010b/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Conecte--se-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Conecte--se-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a> \</p>
+## 🤝 Vamos nos conectar?
 
-\<p align="center">
-&#x20; \*\*Tecnologia, inovação e colaboração para construir o futuro.\*\*
-\</p>
+Estou aberto a conexões profissionais, oportunidades de trabalho, networking, parcerias, colaboração em projetos e troca de conhecimentos nas áreas de Engenharia de Software, Cibersegurança e Inteligência Artificial.
+
+\<p align="center">   \<a href="[https://www.linkedin.com/in/wellington-wellmac-56649010b/](https://www.linkedin.com/in/wellington-wellmac-56649010b/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Conecte--se-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Conecte--se-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />   \</a>   \<a href="mailto\:dev.wellmac\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Entre_em_contato-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Entre_em_contato-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email" />   \</a>   \<a href="[https://wa.me/5561991071342](https://wa.me/5561991071342)">     \<img src="[https://img.shields.io/badge/WhatsApp-Fale_comigo-25D366?style=for-the-badge&logo=whatsapp&logoColor=white](https://img.shields.io/badge/WhatsApp-Fale_comigo-25D366?style=for-the-badge\&logo=whatsapp\&logoColor=white)" alt="WhatsApp" />   \</a> \</p>
+
+\<p align="center">   \<strong>Construindo soluções. Aprendendo continuamente. Evoluindo com tecnologia.\</strong> \</p>
+
+\<p align="center">   ⭐ Obrigado por visitar meu perfil! \</p>
+
 
 
