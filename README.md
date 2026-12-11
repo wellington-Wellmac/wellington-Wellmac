@@ -19,7 +19,7 @@ Minha experiência contempla desenvolvimento Backend e Frontend, APIs REST, Web 
 - Java, Java EE, Spring Boot e Node.js/NestJS.
 - Python, Django e Django REST Framework.
 - Angular, React e Vue.js.
-- PostgreSQL, MySQL, IBM DB2 e SQL.
+- PostgreSQL, MySQL, SQL Server, Oracle e IBM DB2.
 - Docker, Git, Jenkins e GitLab CI/CD.
 - JUnit, Mockito, Selenium e Robot Framework.
 
@@ -31,109 +31,193 @@ Tenho interesse constante em arquitetura de software, engenharia de sistemas dis
 
 ### ⚙️ Backend
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Java EE](https://img.shields.io/badge/Java_EE-007396?style=for-the-badge&logo=jakartaee&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+[![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://www.java.com/)
+[![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)](https://spring.io/projects/spring-boot)
+[![Java EE](https://img.shields.io/badge/Java_EE-007396?style=for-the-badge&logo=jakartaee&logoColor=white)](https://jakarta.ee/)
+[![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)](https://nodejs.org/)
+[![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)](https://nestjs.com/)
+[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)](https://www.djangoproject.com/)
+[![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)](https://go.dev/)
 
 ### 🎨 Frontend
 
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+[![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)](https://angular.dev/)
+[![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://react.dev/)
+[![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D)](https://vuejs.org/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/docs/Web/JavaScript)
+[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/docs/Web/HTML)
+[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/docs/Web/CSS)
 
-### 🗄️ Banco de Dados
+### 🗄️ Bancos de Dados
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![IBM DB2](https://img.shields.io/badge/IBM_DB2-052FAD?style=for-the-badge&logo=ibm&logoColor=white)
+[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
+[![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)](https://www.mysql.com/)
+[![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)](https://www.microsoft.com/sql-server)
+[![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)](https://www.oracle.com/database/)
+[![IBM DB2](https://img.shields.io/badge/IBM_DB2-052FAD?style=for-the-badge&logo=ibm&logoColor=white)](https://www.ibm.com/products/db2)
+[![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)](https://redis.io/)
 
-### 🏗️ Arquitetura e Engenharia de Software
+### 📨 Mensageria e Comunicação Assíncrona
 
-- Domain-Driven Design (DDD).
-- SOLID e Clean Code.
-- Clean Architecture.
-- Arquitetura Hexagonal (Ports and Adapters).
-- Microsserviços e Microfrontends.
-- Design Patterns.
-- APIs REST e Web Services SOAP.
-- Mensageria e integração entre sistemas.
-- JPA e Hibernate.
+[![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)](https://kafka.apache.org/)
+[![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)](https://www.rabbitmq.com/)
+[![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)](https://redis.io/)
 
-### 🔧 DevOps e Ferramentas
+- Event-Driven Architecture.
+- Comunicação assíncrona.
+- Filas e publicação/assinatura (Pub/Sub).
+- Processamento de eventos.
+- Integração entre microsserviços.
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
+### 🏗️ Arquitetura de Software
+
+- **Microservices Architecture** — [Referência](https://microservices.io/)
+- **Clean Architecture** — [Referência](https://blog.cleancoder.com/)
+- **Hexagonal Architecture (Ports and Adapters)** — [Referência](https://alistair.cockburn.us/hexagonal-architecture/)
+- **Domain-Driven Design (DDD)** — [Referência](https://www.domainlanguage.com/ddd/)
+- **Layered Architecture** — Arquitetura em camadas.
+- **Event-Driven Architecture** — Arquitetura orientada a eventos.
+- **CQRS** — Command Query Responsibility Segregation.
+- **Event Sourcing** — Armazenamento de eventos.
+- **Microfrontends** — [Referência](https://micro-frontends.org/)
+- **MVC** — Model-View-Controller.
+- **API Gateway** e integração de sistemas.
+- Sistemas distribuídos e escalabilidade.
+
+### 🧩 Princípios e Padrões de Projeto
+
+**Princípios de desenvolvimento:**
+
+- SOLID.
+- DRY (Don't Repeat Yourself).
+- KISS (Keep It Simple, Stupid).
+- YAGNI (You Aren't Gonna Need It).
+- Separation of Concerns.
+- Clean Code.
+- Fail Fast.
+- Dependency Inversion.
+
+**Design Patterns — Padrões GoF:**
+
+- Singleton.
+- Factory Method e Abstract Factory.
+- Builder.
+- Strategy.
+- Observer.
+- Adapter.
+- Facade.
+- Decorator.
+- Repository.
+- Dependency Injection.
+- Template Method.
+- Chain of Responsibility.
+
+Referência de estudos: [Refactoring Guru — Design Patterns](https://refactoring.guru/design-patterns)
+
+### 🐳 DevOps, Cloud e Ferramentas
+
+[![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://www.docker.com/)
+[![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)](https://kubernetes.io/)
+[![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/)
+[![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)](https://about.gitlab.com/)
+[![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)](https://github.com/features/actions)
+[![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)](https://www.jenkins.io/)
+[![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)](https://maven.apache.org/)
+[![Gradle](https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white)](https://gradle.org/)
+[![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white)](https://www.sonarsource.com/products/sonarqube/)
 
 ---
 
 ## 🧪 Qualidade de Software e Testes
 
-Experiência com qualidade de software, testes automatizados e validação de sistemas corporativos.
+[![JUnit](https://img.shields.io/badge/JUnit-25A162?style=for-the-badge&logo=junit5&logoColor=white)](https://junit.org/)
+[![Mockito](https://img.shields.io/badge/Mockito-78A641?style=for-the-badge)](https://site.mockito.org/)
+[![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)](https://www.selenium.dev/)
+[![Robot Framework](https://img.shields.io/badge/Robot_Framework-000000?style=for-the-badge&logo=robotframework&logoColor=white)](https://robotframework.org/)
+[![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)](https://pytest.org/)
 
-- JUnit e Mockito.
-- Selenium e Robot Framework.
 - Testes unitários e de integração.
-- Testes de APIs.
-- Automação de testes.
+- Testes de APIs REST.
+- Testes funcionais e automatizados.
+- Testes de regressão.
+- Qualidade e cobertura de código.
 - Validação de sistemas legados.
 - Mainframe, COBOL e JCL.
 
 ---
 
-## 🔐 Segurança da Informação e Cibersegurança
+## 🔐 Segurança da Informação, Cibersegurança e DevSecOps
 
-Atualmente ampliando meus conhecimentos em Segurança da Informação e Cibersegurança, buscando integrar práticas de segurança ao ciclo de desenvolvimento de software.
+Estudando e aprofundando conhecimentos em segurança de aplicações, desenvolvimento seguro e proteção de sistemas corporativos.
 
-**Áreas de interesse e estudo:**
+### Ferramentas de Segurança
+
+[![OWASP](https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white)](https://owasp.org/)
+[![OWASP ZAP](https://img.shields.io/badge/OWASP_ZAP-00549E?style=for-the-badge&logo=owasp&logoColor=white)](https://www.zaproxy.org/)
+[![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=portswigger&logoColor=white)](https://portswigger.net/burp)
+[![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white)](https://www.sonarsource.com/products/sonarqube/)
+[![Semgrep](https://img.shields.io/badge/Semgrep-2D7FF9?style=for-the-badge)](https://semgrep.dev/)
+[![Trivy](https://img.shields.io/badge/Trivy-1904DA?style=for-the-badge)](https://trivy.dev/)
+[![Gitleaks](https://img.shields.io/badge/Gitleaks-222222?style=for-the-badge)](https://github.com/gitleaks/gitleaks)
+
+**Outras ferramentas e referências:**
+
+- [OWASP Top 10](https://owasp.org/www-project-top-ten/) — principais riscos de aplicações web.
+- [OWASP API Security Top 10](https://owasp.org/www-project-api-security/) — segurança de APIs.
+- [OWASP ASVS](https://owasp.org/www-project-application-security-verification-standard/) — requisitos de verificação de segurança.
+- [OWASP Dependency-Check](https://owasp.org/www-project-dependency-check/) — análise de dependências.
+- [Trivy](https://trivy.dev/) — análise de vulnerabilidades em containers e dependências.
+- [Semgrep](https://semgrep.dev/) — análise estática de código.
+- [Gitleaks](https://github.com/gitleaks/gitleaks) — identificação de segredos expostos.
+- [SonarQube](https://www.sonarsource.com/products/sonarqube/) — qualidade e análise estática de código.
+- [Burp Suite](https://portswigger.net/burp) — testes de segurança de aplicações web.
+- [OWASP ZAP](https://www.zaproxy.org/) — análise dinâmica de aplicações web.
+
+### Conceitos de Segurança
 
 - Application Security (AppSec).
 - Secure Software Development.
 - DevSecOps.
-- OWASP e vulnerabilidades em aplicações.
-- Segurança de APIs.
+- Security by Design.
 - Autenticação e autorização.
-- Gestão de riscos e proteção de dados.
+- OAuth 2.0 e OpenID Connect.
+- JWT e gerenciamento de sessões.
+- Segurança de APIs.
+- SQL Injection e outras vulnerabilidades.
+- Criptografia e proteção de dados.
+- Gestão de riscos.
 - LGPD.
-- Segurança em ambientes Cloud.
-- Modelos de responsabilidade compartilhada.
-
-Meu objetivo é desenvolver aplicações considerando segurança, confidencialidade, integridade e disponibilidade desde as etapas iniciais do desenvolvimento.
+- Segurança em Cloud.
+- Modelo de responsabilidade compartilhada.
 
 ---
 
-## 🤖 Inteligência Artificial e Machine Learning
+## 🤖 Inteligência Artificial, Machine Learning e IA Generativa
 
 Estudando e desenvolvendo projetos práticos relacionados à Inteligência Artificial, com foco em redes neurais e aplicações inteligentes.
 
-**Tecnologias e conceitos em estudo:**
+[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)](https://pytorch.org/)
+[![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)](https://www.tensorflow.org/)
+[![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)](https://numpy.org/)
+[![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)](https://pandas.pydata.org/)
+
+**Áreas de estudo:**
 
 - Inteligência Artificial (IA).
 - Machine Learning.
 - Deep Learning.
 - Redes Neurais Artificiais.
-- Redes Neurais Convolucionais (CNN).
-- PyTorch.
-- TensorFlow.
+- Redes MLP e CNN.
+- Processamento de Linguagem Natural (NLP).
 - Large Language Models (LLMs).
 - IA Generativa.
 - Engenharia de Prompts.
-- Embeddings.
+- Embeddings e bancos vetoriais.
 - Retrieval-Augmented Generation (RAG).
 - Integração de modelos de IA com aplicações.
-
-Tenho como objetivo conectar Engenharia de Software, Inteligência Artificial e Segurança para desenvolver soluções inteligentes, escaláveis e seguras.
 
 ---
 
@@ -216,20 +300,14 @@ Estou aberto a conexões profissionais, oportunidades de trabalho, colaboração
 
 ⭐ Obrigado por visitar meu perfil!
 
+## 📫 Vamos conversar?
 
+Estou aberto a oportunidades profissionais, networking, parcerias e colaboração em projetos de Engenharia de Software, Inteligência Artificial e Cibersegurança.
 
-## 🛠️ Mais Tecnologias e Ferramentas  
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![Golang](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
+\<p align="center">   \<a href="mailto\:dev.wellmac\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Entre_em_contato-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Entre_em_contato-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a>   \<a href="[https://wa.me/5561991071342](https://wa.me/5561991071342)">     \<img src="[https://img.shields.io/badge/WhatsApp-Fale_comigo-25D366?style=for-the-badge&logo=whatsapp&logoColor=white](https://img.shields.io/badge/WhatsApp-Fale_comigo-25D366?style=for-the-badge\&logo=whatsapp\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/wellington-wellmac-56649010b/](https://www.linkedin.com/in/wellington-wellmac-56649010b/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Conecte--se-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Conecte--se-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a> \</p>
 
-## 📫 Entre em Contato  
-- *Email*: dev.wellmac@email.com  
+\<p align="center">
+&#x20; \*\*Tecnologia, inovação e colaboração para construir o futuro.\*\*
+\</p>
+
 
