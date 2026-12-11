@@ -2,7 +2,7 @@
 
 ### Java Full Stack Developer | Software Engineer | AI & Cybersecurity Enthusiast
 
-\<p align="center">   \<a href="[https://www.linkedin.com/in/wellington-wellmac-56649010b/](https://www.linkedin.com/in/wellington-wellmac-56649010b/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Perfil%20Profissional-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Perfil%20Profissional-0A66C2?style=for-the-badge\&logo=linkedin)" />   \</a>   \<a href="[https://github.com/SEU_USUARIO_GITHUB](https://github.com/SEU_USUARIO_GITHUB)">     \<img src="[https://img.shields.io/badge/GitHub-Portfólio-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Portfólio-181717?style=for-the-badge\&logo=github)" />   \</a> \</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Perfil_Profissional-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/wellington-wellmac-56649010b/)
 
 ---
 
@@ -29,32 +29,33 @@ Tenho interesse constante em arquitetura de software, engenharia de sistemas dis
 
 ## 💻 Stack Tecnológica
 
-### Backend
+### ⚙️ Backend
 
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Java EE](https://img.shields.io/badge/Java_EE-007396?style=for-the-badge&logo=jakartaee&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
 
+### 🎨 Frontend
 
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
+### 🗄️ Banco de Dados
 
-\
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![IBM DB2](https://img.shields.io/badge/IBM_DB2-052FAD?style=for-the-badge&logo=ibm&logoColor=white)
 
-
-### Frontend
-
-
-
-
-
-
-\
-
-
-### Banco de Dados
-
-
-\
-
-
-### Arquitetura e Engenharia de Software
+### 🏗️ Arquitetura e Engenharia de Software
 
 - Domain-Driven Design (DDD).
 - SOLID e Clean Code.
@@ -66,14 +67,14 @@ Tenho interesse constante em arquitetura de software, engenharia de sistemas dis
 - Mensageria e integração entre sistemas.
 - JPA e Hibernate.
 
-### DevOps e Ferramentas
+### 🔧 DevOps e Ferramentas
 
-
-
-
-
-\
-
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
 
 ---
 
@@ -110,7 +111,9 @@ Atualmente ampliando meus conhecimentos em Segurança da Informação e Ciberseg
 
 Meu objetivo é desenvolver aplicações considerando segurança, confidencialidade, integridade e disponibilidade desde as etapas iniciais do desenvolvimento.
 
- 🤖 Inteligência Artificial e Machine Learning
+---
+
+## 🤖 Inteligência Artificial e Machine Learning
 
 Estudando e desenvolvendo projetos práticos relacionados à Inteligência Artificial, com foco em redes neurais e aplicações inteligentes.
 
@@ -195,9 +198,11 @@ Acredito que a combinação entre engenharia de software, arquitetura, seguranç
 
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=SEU_USUARIO_GITHUB&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true](https://github-readme-stats.vercel.app/api?username=SEU_USUARIO_GITHUB\&show_icons=true\&theme=tokyonight\&include_all_commits=true\&count_private=true)" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO_GITHUB&layout=compact&theme=tokyonight](https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO_GITHUB\&layout=compact\&theme=tokyonight)" /> \</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=SEU_USUARIO_GITHUB&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true)
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=SEU_USUARIO_GITHUB&theme=tokyonight](https://streak-stats.demolab.com?user=SEU_USUARIO_GITHUB\&theme=tokyonight)" /> \</p>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO_GITHUB&layout=compact&theme=tokyonight)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=SEU_USUARIO_GITHUB&theme=tokyonight)
 
 ---
 
@@ -205,14 +210,15 @@ Acredito que a combinação entre engenharia de software, arquitetura, seguranç
 
 Estou aberto a conexões profissionais, oportunidades de trabalho, colaboração em projetos e troca de conhecimentos sobre Engenharia de Software, Cibersegurança e Inteligência Artificial.
 
-\<p align="center">   \<a href="[https://www.linkedin.com/in/wellington-wellmac-56649010b/](https://www.linkedin.com/in/wellington-wellmac-56649010b/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Conecte--se-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Conecte--se-0A66C2?style=for-the-badge\&logo=linkedin)" />   \</a> \</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conecte--se-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/wellington-wellmac-56649010b/)
 
-\<p align="center">   \<strong>Construindo soluções. Aprendendo continuamente. Evoluindo com tecnologia.\</strong> \</p>
+**Construindo soluções. Aprendendo continuamente. Evoluindo com tecnologia.**
 
-\<p align="center">   ⭐ Obrigado por visitar meu perfil! \</p>
+⭐ Obrigado por visitar meu perfil!
 
 
-## 🛠️ Tecnologias e Ferramentas  
+
+## 🛠️ Mais Tecnologias e Ferramentas  
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
